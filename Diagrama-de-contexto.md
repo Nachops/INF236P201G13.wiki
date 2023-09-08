@@ -1,0 +1,1 @@
+En el diagrama de contexto podemos ver al lado izquierdo las entidades productoras yal lado derecho las entidades consumidoras.
