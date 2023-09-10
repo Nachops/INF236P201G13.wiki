@@ -5,4 +5,6 @@ Objetivos:
 - Acceso en tiempo real
 
 Criterios de éxito:
--
+- Tiempos de espera reducidos
+- Satisfacción por parte del personal y clientes
+- Disminución de problemas y reclamos
