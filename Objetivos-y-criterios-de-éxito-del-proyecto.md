@@ -1,4 +1,4 @@
-La creacion del software automatizara una tarea cotidiana del personal de salud del departamento de imagineologia, el cual posee varios objetivos, todos destinados a mejorar la eficiencia, precisión y calidad del servicio.  
+La creación del software automatizará una tarea cotidiana del personal de salud del departamento de imagineología, el cual posee varios objetivos, todos destinados a mejorar la eficiencia, precisión y calidad del servicio.  
 
 **Objetivos:**
 * Reducción de Errores: La automatización eliminaría los errores humanos asociados con la escritura manual en cuadernos y la modificación arbitraria de horarios.
