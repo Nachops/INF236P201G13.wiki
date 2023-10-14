@@ -1,3 +1,6 @@
-*I1
-*I2
-*I3
+## Grupo 13
+### Paralelo 201
+
+* Nangel Coello
+* Aymara Rojas
+* Matías Sandoval
