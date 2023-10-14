@@ -7,4 +7,4 @@ Página de nuestra primera entrega.
 * [Actores relevantes](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
-* [Diagramas de Secuencia](Diagramas-de-Secuencia)
+* [Diagramas de secuencia](Diagramas-de-secuencia)
