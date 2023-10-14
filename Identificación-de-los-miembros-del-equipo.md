@@ -1,5 +1,4 @@
-## Grupo 13
-### Paralelo 201
+### Grupo 13, Paralelo 201
 
 * Nangel Coello
 * Aymara Rojas
