@@ -3,4 +3,4 @@ Además, con los botones expandir, es pueden ver mas detalles con respecto a las
 
 Además se encuentran botones para avanzar en las semanas, eventualmente, esto cambiará las horas en los bloques, pero esto no ocurre en el estado actual, pues no está conectado a una base de datos (pero si muestra cambios en las fechas de los días de la semana).
 
-https://youtu.be/sPxcLnYNnU0
+Video: https://youtu.be/sPxcLnYNnU0
