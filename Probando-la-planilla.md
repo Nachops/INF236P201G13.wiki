@@ -1,0 +1,4 @@
+Para probar el prototipo de l aplanilla en su estado actual, al no estar sincronizada con una base de datos, basta con apretar el boton agregar hora, para que la cantidad de horas disponibles disminuya, representando la agendacion de una hora.
+Ademas, con los botones expandir, es puedne ver mas detalles con respecto a las horas delbloque, que ahora mismo son place holders, pues no esta conectada a una base de datos. Si se clikea en la miniatura de un examen, se expande mostrando el detalle del examen, que de momento es un placeholder, pues no esta conectada a una base de datos.
+
+Ademas se encuentran botones para avanzar en las semanas, eventualmente, esto cambiara las horas en los bloques, pero esto no ocurre en el estado actual, pues no esta conectado a una base de datos (pero si muestra cambios en las fechas de los dias de la semana). 
