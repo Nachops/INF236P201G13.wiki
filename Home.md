@@ -8,3 +8,4 @@
 * [Diagramas de secuencia](Diagramas-de-secuencia)
 * [Evidencia de levantamiento](Evidencia-de-levantamiento)
 * [Probando la planilla](Probando-la-planilla)
+* [Resultado del proyecto](Resultado-del-proyecto)
